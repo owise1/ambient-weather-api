@@ -1,9 +1,8 @@
 # Ambient Weather API
 
-A simple wrapper for the *forthcoming* AmbientWeather.net API
+A simple wrapper for the AmbientWeather.net API
 
-* [API Docs](https://ambientweather.docs.apiary.io/)
-* [API Wiki](https://github.com/ambient-weather/api-docs/wiki)
+* [API Docs](https://github.com/ambient-weather/api-docs)
 * check out the [examples](examples/)
 
 ## Installation 
@@ -26,7 +25,7 @@ const api = new AmbientWeatherApi({
     * `@return` - Promise containing array of device objects
 * `deviceData(macAddress, options)` - fetch data for a specific device
     * `macAddress` - (required)
-    * `options` - limit, endDate see [docs](https://ambientweather.docs.apiary.io/)
+    * `options` - limit, endDate see [docs](https://github.com/ambient-weather/api-docs/blob/master/docs/rest-api.md#query-device-data)
     * `@return` - Promise containing array of data objects
     
 ## Realtime Methods
